@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.cache/
+qa-output/
+alis-website.zip
+podglad/

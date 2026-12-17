@@ -1,0 +1,30 @@
+{
+  "_info": "Realizacje w galerii. Każda realizacja to album zdjęć z content/photos.json (pole photos: lista slugów, w kolejności oglądania). Siatka pokazuje okładkę (pole cover, domyślnie pierwsze zdjęcie), kliknięcie otwiera cały album. Jedno zdjęcie może należeć tylko do jednej realizacji. Docelowo 6–10 zdjęć na realizację; build wypisuje realizacje, którym brakuje zdjęć. Realizacja bez zdjęć pokazuje się jako miejsce oznaczone [DO UZUPEŁNIENIA]. Opisem zdjęć jest ich alt w photos.json.",
+  "groups": [
+    {
+      "id": "drzwi",
+      "title": "Drzwi wewnętrzne i zewnętrzne",
+      "filters": true,
+      "realizations": [
+        { "name": "Białe drzwi z ozdobnymi opaskami", "photos": ["wewnetrzne-biale-drzwi-z-opaskami"] },
+        { "name": "Drzwi z matowym szkłem w metalowej ramie", "photos": ["wewnetrzne-drzwi-szklane-rama"] },
+        { "name": "Białe drzwi płycinowe w łazience", "photos": ["wewnetrzne-drzwi-lazienka"] },
+        { "name": "Dwuskrzydłowe drzwi przeszklone w czarnej ramie", "photos": ["wewnetrzne-drzwi-przeszklone-czarna-rama"] },
+        { "name": "Klamka na drzwiach w kolorze drewna", "photos": ["wewnetrzne-klamka-detal"] },
+        { "name": "Białe drzwi we wnętrzu ze sztukaterią", "photos": ["wewnetrzne-biale-drzwi-sztukateria"] },
+        { "name": "Drzwi w kolorze drewna w korytarzu", "photos": ["wewnetrzne-drzwi-drewno"] },
+        { "name": "Drzwi zewnętrzne w starym budynku", "photos": ["zewnetrzne-przed-montazem", "zewnetrzne-po-montazu"], "cover": "zewnetrzne-po-montazu" }
+      ]
+    },
+    {
+      "id": "przesuwne",
+      "title": "Drzwi przesuwne, ukryte i kasety",
+      "filters": false,
+      "realizations": [
+        { "name": "Drzwi przesuwne", "photos": [] },
+        { "name": "Drzwi ukryte", "photos": [] },
+        { "name": "Kasety", "photos": [] }
+      ]
+    }
+  ]
+}

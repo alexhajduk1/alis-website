@@ -1,0 +1,21 @@
+{
+  "name": "alis-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Strona internetowa ALIS – profesjonalny montaż drzwi wewnętrznych i zewnętrznych, Gdańsk.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && php -S 127.0.0.1:8080 -t dist",
+    "preview": "php -S 127.0.0.1:8080 -t dist",
+    "podglad": "node scripts/build.mjs && node scripts/build-preview.mjs",
+    "qa": "node scripts/qa/run.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.0",
+    "sharp": "^0.34.0"
+  }
+}

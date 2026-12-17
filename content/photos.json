@@ -1,0 +1,85 @@
+{
+  "_info": "Zdjęcia realizacji ALIS pobrane z publicznego profilu Facebook „Alis Profesjonalny Montaż Drzwi” (id 100083608037750). Kolejność tablicy = kolejność w galerii. Aby dodać zdjęcie: wrzuć plik JPG do source-photos/, dopisz wpis poniżej i uruchom `npm run build`. Pole layout: 'wide' (kafel na 2 kolumny, dla zdjęć poziomych) albo 'tall'. Pole crop (opcjonalne) przycina oryginał przed skalowaniem: {left, top, width, height} w pikselach.",
+  "photos": [
+    {
+      "slug": "wewnetrzne-biale-drzwi-z-opaskami",
+      "file": "facebook/wewnetrzne-biale-drzwi-z-opaskami.jpg",
+      "facebookPhotoId": "870504256_1099413819522209",
+      "category": "wewnetrzne",
+      "layout": "wide",
+      "alt": "Dwoje białych drzwi wewnętrznych z ozdobnymi opaskami na bordowej ścianie, podłoga w jodełkę"
+    },
+    {
+      "slug": "wewnetrzne-drzwi-szklane-rama",
+      "file": "facebook/wewnetrzne-drzwi-szklane-rama.jpg",
+      "facebookPhotoId": "930422671_1135047042625553",
+      "category": "wewnetrzne",
+      "layout": "tall",
+      "alt": "Drzwi z matowym szkłem w jasnej metalowej ramie ze szprosami, zamontowane w białej ścianie"
+    },
+    {
+      "slug": "wewnetrzne-drzwi-lazienka",
+      "file": "facebook/wewnetrzne-drzwi-lazienka.jpg",
+      "facebookPhotoId": "867640651_1099413882855536",
+      "category": "wewnetrzne",
+      "layout": "tall",
+      "alt": "Białe drzwi płycinowe w łazience z tapetą w liście i białą boazerią"
+    },
+    {
+      "slug": "wewnetrzne-drzwi-przeszklone-czarna-rama",
+      "file": "facebook/wewnetrzne-drzwi-przeszklone-czarna-rama.jpg",
+      "facebookPhotoId": "295569287_107130195417248",
+      "category": "wewnetrzne",
+      "layout": "wide",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 960,
+        "height": 718
+      },
+      "alt": "Dwuskrzydłowe przeszklone drzwi w czarnej ramie z doświetlem górnym i bocznymi"
+    },
+    {
+      "slug": "wewnetrzne-klamka-detal",
+      "file": "facebook/wewnetrzne-klamka-detal.jpg",
+      "facebookPhotoId": "906129858_1114143308049260",
+      "category": "wewnetrzne",
+      "layout": "wide",
+      "alt": "Zbliżenie radełkowanej klamki na drzwiach w kolorze naturalnego drewna"
+    },
+    {
+      "slug": "wewnetrzne-biale-drzwi-sztukateria",
+      "file": "facebook/wewnetrzne-biale-drzwi-sztukateria.jpg",
+      "facebookPhotoId": "870251878_1099413766188881",
+      "category": "wewnetrzne",
+      "layout": "tall",
+      "alt": "Białe drzwi wewnętrzne z profilowaną opaską we wnętrzu ze sztukaterią na ścianach"
+    },
+    {
+      "slug": "wewnetrzne-drzwi-drewno",
+      "file": "facebook/wewnetrzne-drzwi-drewno.jpg",
+      "facebookPhotoId": "906734664_1114143368049254",
+      "category": "wewnetrzne",
+      "layout": "tall",
+      "alt": "Gładkie drzwi wewnętrzne w kolorze naturalnego drewna w korytarzu z podłogą w szachownicę"
+    },
+    {
+      "slug": "zewnetrzne-przed-montazem",
+      "file": "facebook/zewnetrzne-przed-montazem.jpg",
+      "facebookPhotoId": "903739890_1112039924926265",
+      "category": "zewnetrzne",
+      "layout": "tall",
+      "badge": "Przed montażem",
+      "alt": "Stan przed montażem: przygotowany otwór w elewacji starego budynku, obok dawnych drzwi wejściowych"
+    },
+    {
+      "slug": "zewnetrzne-po-montazu",
+      "file": "facebook/zewnetrzne-po-montazu.jpg",
+      "facebookPhotoId": "903698859_1112039961592928",
+      "category": "zewnetrzne",
+      "layout": "tall",
+      "badge": "Po montażu",
+      "alt": "Stan po montażu: nowe szare drzwi zewnętrzne osadzone w tym samym otworze w elewacji starego budynku"
+    }
+  ]
+}
